@@ -27,7 +27,7 @@ SPS Atlas는 이미지·영상·웹 레퍼런스를 한곳에 모아 검토하�
 ZIP과 릴리스의 `SHA256SUMS`를 같은 폴더에 놓고, PowerShell에서 실제 ZIP 파일 이름을 넣어 비교하세요. 두 값이 같으면 다운로드한 파일이 체크섬과 일치합니다.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\SPSAtlasWorkbench-20261229-win-x64.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\SPSAtlasWorkbench-20261230-win-x64.zip'
 Get-Content -LiteralPath '.\SHA256SUMS'
 ```
 
